@@ -5,8 +5,5 @@ Instructors who are interested in adapting Homebase for a different course and c
 1. ["Sandbox" database](https://drive.google.com/file/d/1pljCgbXUw8OyevtnpfeR6Er4iMYe0hUe/view?usp=sharing)
 1. [Course syllabus](https://drive.google.com/file/d/)
 1. [Assignments](https://drive.google.com/drive/folders/0B89idqv1KuSVWFlTWldLZmp1dW8?usp=sharing)
-1. [Mini-lectures](https://drive.google.com/drive/folders/)
-1. [Final student presentation](https://drive.google.com/file/d/)
-1. [Student course evaluation](https://drive.google.com/file/d/)
 
 These resources are all licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License. The Code base is licensed under a GPL license.
